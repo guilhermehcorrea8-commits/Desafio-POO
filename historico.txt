@@ -1,0 +1,18 @@
+Classe Veiculo
+Responsável por armazenar os dados do veículo, como placa,
+modelo e horário de entrada no estacionamento.
+Também possui um método para exibir os dados.
+
+Classe Historico
+Responsável por salvar e mostrar o histórico dos veículos
+atendidos pelo estacionamento em arquivo TXT.
+
+Classe Estacionamento
+Responsável pela lógica principal do sistema.
+Controla entrada e saída de veículos, vagas disponíveis,
+pesquisa, faturamento e listagem.
+
+Program.cs
+Responsável pelo menu do sistema.
+Controla a interação com o usuário usando switch,
+while e chamadas de métodos.
